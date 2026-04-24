@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page introuvable | Samia Laabas</title>
+    <link rel="icon" href="/wp-content/uploads/2025/10/cropped-LOGO-SL-1-1-32x32.png" sizes="32x32">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .error-code {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(80px, 15vw, 180px);
+            font-weight: 600;
+            background: linear-gradient(135deg, #C69E63 0%, #E8C992 50%, #C69E63 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: #C69E63;
+            margin: 20px auto;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(22px, 4vw, 36px);
+            font-weight: 500;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #888;
+            max-width: 420px;
+            line-height: 1.7;
+            margin-bottom: 36px;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 14px 36px;
+            border: 1px solid #C69E63;
+            color: #C69E63;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: all 0.4s ease;
+        }
+
+        .back-link:hover {
+            background: #C69E63;
+            color: #0a0a0a;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-code">404</div>
+    <div class="divider"></div>
+    <h1>Page introuvable</h1>
+    <p>La page que vous recherchez n'existe pas ou a été déplacée. Retournez à l'accueil pour continuer votre visite.</p>
+    <a href="/" class="back-link">Retour à l'accueil</a>
+</body>
+</html>

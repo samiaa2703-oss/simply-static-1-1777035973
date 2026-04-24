@@ -1,0 +1,170 @@
+/* ==========================================================================
+   Custom CSS — Portfolio Samia Laabas
+   Fichier centralisé pour toutes les corrections et personnalisations
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Reset global
+   -------------------------------------------------------------------------- */
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   2. Navigation — Hover premium & état actif
+   -------------------------------------------------------------------------- */
+.wpr-nav-menu .wpr-menu-item {
+    position: relative !important;
+    transition: color 0.3s ease !important;
+}
+
+/* Supprime l'animation par défaut d'Elementor */
+.wpr-nav-menu .wpr-menu-item::before {
+    display: none !important;
+}
+
+/* Underline dorée animée */
+.wpr-nav-menu .wpr-menu-item::after {
+    content: '' !important;
+    position: absolute !important;
+    width: 0 !important;
+    height: 1px !important;
+    bottom: -2px !important;
+    left: 50% !important;
+    background-color: #C69E63 !important;
+    transition: width 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+    transform: translateX(-50%) !important;
+}
+
+/* Activation de l'underline au hover et pour la page active */
+.wpr-nav-menu .wpr-menu-item:hover::after,
+.wpr-nav-menu .wpr-menu-item.wpr-active-menu-item::after,
+.current-menu-item > .wpr-menu-item::after,
+.current_page_item > .wpr-menu-item::after {
+    width: 100% !important;
+}
+
+/* Couleur dorée au hover et pour la page active */
+.wpr-nav-menu .wpr-menu-item:hover,
+.wpr-nav-menu .wpr-menu-item.wpr-active-menu-item,
+.current-menu-item > .wpr-menu-item,
+.current_page_item > .wpr-menu-item {
+    color: #C69E63 !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. Page Contact — Suppression du margin-top sur la section hero
+   -------------------------------------------------------------------------- */
+.elementor-element-21015c370,
+.elementor-element-21015c370 .e-con-inner,
+.elementor-element-21015c370 .elementor-widget-wrap.elementor-element-populated,
+.elementor-element-bde22bd .e-con-inner,
+.elementor-element-bde22bd .elementor-widget-wrap.elementor-element-populated {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. Page d'accueil — Alignement parfait des textes "Mes Projets"
+   -------------------------------------------------------------------------- */
+@media(min-width: 768px) {
+    /* On force le conteneur de l'image à avoir une taille fixe pour aligner les textes en dessous */
+    .elementor-element-992f945 .elementor-widget-image {
+        height: 260px !important;
+        min-height: 260px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    /* On s'assure que l'image ne dépasse pas et s'adapte sans être coupée */
+    .elementor-element-992f945 .elementor-widget-image img {
+        max-height: 100% !important;
+        width: 100% !important;
+        object-fit: cover !important;
+        border-radius: 8px;
+    }
+
+    /* On force les cartes à aligner leur contenu vers le haut pour éviter les grands espaces vides */
+    .elementor-element-e9a134d, 
+    .elementor-element-ed842cb, 
+    .elementor-element-d1416c2 {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+    }
+}
+
+/* !!! CRUCIAL : Annuler les marges bidouillées manuellement dans Elementor (75px, 120px) !!! */
+.elementor-element-992f945 .elementor-widget > .elementor-widget-container {
+    margin: 0 !important;
+}
+
+/* Cache le widget "Spacer" ajouté dans la 3ème colonne */
+.elementor-element-992f945 .elementor-widget-spacer {
+    display: none !important;
+}
+
+/* Espacement propre et identique pour tous les titres */
+.elementor-element-992f945 .elementor-widget-heading > .elementor-widget-container {
+    margin-top: 20px !important;
+    margin-bottom: 10px !important;
+}
+
+/* Espacement propre pour les textes */
+.elementor-element-992f945 .elementor-widget-text-editor > .elementor-widget-container {
+    margin-top: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. Page d'accueil — UI/UX Premium Section "Mes Projets"
+   -------------------------------------------------------------------------- */
+/* Conteneur de chaque carte projet */
+.elementor-element-e9a134d, 
+.elementor-element-ed842cb, 
+.elementor-element-d1416c2 {
+    background-color: #ffffff;
+    border: 1px solid rgba(0,0,0,0.04);
+    border-radius: 16px;
+    padding: 25px !important;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* Hover sur la carte entière */
+.elementor-element-e9a134d:hover, 
+.elementor-element-ed842cb:hover, 
+.elementor-element-d1416c2:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    border-color: #C69E63;
+}
+
+/* Effet sur l'image au hover de la carte */
+.elementor-element-992f945 .elementor-widget-image img {
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.elementor-element-e9a134d:hover .elementor-widget-image img, 
+.elementor-element-ed842cb:hover .elementor-widget-image img, 
+.elementor-element-d1416c2:hover .elementor-widget-image img {
+    transform: scale(1.04) !important;
+}
+
+/* Couleur du titre au hover */
+.elementor-element-e9a134d .elementor-heading-title, 
+.elementor-element-ed842cb .elementor-heading-title, 
+.elementor-element-d1416c2 .elementor-heading-title {
+    transition: color 0.3s ease !important;
+}
+
+.elementor-element-e9a134d:hover .elementor-heading-title, 
+.elementor-element-ed842cb:hover .elementor-heading-title, 
+.elementor-element-d1416c2:hover .elementor-heading-title {
+    color: #C69E63 !important;
+}
